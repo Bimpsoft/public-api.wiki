@@ -5,3 +5,9 @@
 
 ### Скільки живуть токени?
 `access-token` будь-якого типу живе 1 годину. Після чого його необхідно оновлювати через роут [auth/refresh](https://app.bimpsoft.com/docs/static/index.html#/auth/post_org2_auth_api_refresh) за допомогою `refresh-token` отриманого під час логіну або попередього refresh. `refresh-token` живе 1 тиждень, після чого знову варто викликати [auth/login](https://app.bimpsoft.com/docs/static/index.html#/auth/post_org2_auth_api_login).
+
+### Формати помилок
+Формат виведення помилок поки не стандартизований. Єдине чому варто довіряти, це статусу відповіді:
+- 200 - все добре
+- 4xx - помилка зі сторони користувача
+- 5xx - помилка сервісу
